@@ -5,3 +5,4 @@ The python_article_for_beginners folder contains simple Python codes for beginne
 The codes cover basic Python concepts such as printing, variables, user input, arithmetic operations, lists e.t.c.
 
 They are designed to help beginners understand Python fundamentals through simple, practical examples.
+The **Dev.to** article link is: https://dev.to/gloriaawinja/python-101-your-complete-beginners-guide-from-setup-to-running-programs-13b6
